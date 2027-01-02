@@ -23,10 +23,11 @@
 <br />
 
 <div align="center">
-  <a href="https://www.gitanimals.org/ko-KR">
-    <img src="https://render.gitanimals.org/lines/55555-Jyeon" width="600" height="120"/>
+  <a href="[https://www.gitanimals.org/ko-KR](https://www.gitanimals.org/en-US?utm_medium=image&utm_source=55555-Jyeon&utm_content=line)">
+    <img src="https://render.gitanimals.org/lines/55555-Jyeon?pet-id=926412316898066358" width="600" height="120"/>
   </a>
 </div> 
+
 
 <div align="center">
   <a href="[gitanimals.org](https://www.gitanimals.org/ko-KR)">
