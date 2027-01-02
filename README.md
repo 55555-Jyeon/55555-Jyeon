@@ -30,10 +30,11 @@
 
 
 <div align="center">
-  <a href="[gitanimals.org](https://www.gitanimals.org/ko-KR)">
+  <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=55555-Jyeon&utm_content=farm">
     <img src="https://render.gitanimals.org/farms/55555-Jyeon" width="600" height="300" />
   </a>
 </div>
+
 
 <br />
 <br />
